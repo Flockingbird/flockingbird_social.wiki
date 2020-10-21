@@ -6,6 +6,12 @@ If you have the competence "Graphic Design" and aspiration "Rust language", and 
 
 We're trying to find a model that might work, without waving the magic "algorithms" or "AI" wand around. And we think competences + aspirations is that.
 
+> Indeed, a good balance between "engaging" and "enthralling" is crucial. We can and should do better than "silicon valley".
+
+For now, we want to start simple and only let you manage your own list of competences and list of aspirations. (limited in amount and length). Each keyword can be limited in visibility too (privacy).
+
+Others can tag you though; an important feature, but one that could spin into some popularity contest or spam-feature so we must be careful.
+
 ## Direct messages, chat etc:
 
 The way we envision it, is to leave "to talk to" to other networks. we believe there most often already are established channels "to communicate", or otherwise can easily use such channels.
